@@ -1,0 +1,78 @@
+# Core Framework
+langchain>=0.1.0
+langchain-google-genai>=1.0.0
+langchain-community>=0.0.20
+streamlit>=1.29.0
+
+# Database & Storage
+sqlalchemy>=2.0.0
+pinecone>=3.0.0  # Changed from pinecone-client to pinecone
+alembic>=1.13.0
+
+# AI & ML
+google-generativeai>=0.3.0
+openai-whisper>=20231117
+transformers>=4.36.0
+torch>=2.1.0
+sentence-transformers>=2.2.0
+
+# Evaluation
+ragas>=0.1.0
+deepeval>=0.20.0
+datasets>=2.16.0
+
+# Audio/Video Processing
+pydub>=0.25.1
+librosa>=0.10.1
+moviepy>=1.0.3
+ffmpeg-python>=0.2.0
+speechrecognition>=3.10.0
+
+# Web & UI
+streamlit-authenticator>=0.2.3
+streamlit-option-menu>=0.3.6
+plotly>=5.17.0
+pandas>=2.1.0
+numpy>=1.24.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+pydantic>=2.5.0
+typing-extensions>=4.8.0
+python-multipart>=0.0.6
+
+# Email & Notifications
+email-validator>=2.1.0
+
+# Logging & Monitoring
+loguru>=0.7.2
+prometheus-client>=0.19.0
+
+# Development & Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-mock>=3.12.0
+black>=23.11.0
+flake8>=6.1.0
+mypy>=1.7.0
+pre-commit>=3.6.0
+
+# File Handling
+python-magic>=0.4.27
+pillow>=10.1.0
+pypdf2>=3.0.1
+
+# Date & Time
+python-dateutil>=2.8.2
+pytz>=2023.3
+
+# Security
+bcrypt>=4.1.2
+cryptography>=41.0.0
+passlib>=1.7.4
+
+# HTTP & API
+httpx>=0.25.0
+fastapi>=0.104.0  # For future API endpoints
+uvicorn>=0.24.0
